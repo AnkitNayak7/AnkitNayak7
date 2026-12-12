@@ -130,5 +130,5 @@ Technical Program Manager with **9+ years** delivering enterprise data platforms
 ### 🔗 Connect
 
 [![Email](https://img.shields.io/badge/ankit.nyk2331%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ankit.nyk2331@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin.com%2Fin%2Fankit--nayak7-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitnayak7)
+[![LinkedIn](https://img.shields.io/badge/linkedin.com%2Fin%2Fankitnayak7-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitnayak7)
 [![Location](https://img.shields.io/badge/Bengaluru%2C_India-34A853?style=flat-square&logo=googlemaps&logoColor=white)](#)
