@@ -111,21 +111,20 @@ Technical Program Manager with **9+ years** delivering enterprise data platforms
  
 ### 🏆 Certifications & recognition
  
-<div align="center">
-  <div style="width: 80%;">
- 
-<table border="0" cellspacing="0" cellpadding="8" width="100%">
+<table width="100%" cellspacing="0" cellpadding="10">
   <tr>
-    <td align="center">📋 <b>PMP® Certified</b><br>PMI · June 2026</td>
-    <td align="center">☁️ <b>Google Cloud<br>GenAI Engineer</b><br>Google Cloud</td>
-    <td align="center">🥇 <b>Extra Mile Award</b><br>Sept 2021 · Knowledge Lens</td>
-    <td align="center">🏛️ <b>Govt. of Karnataka Appreciation</b><br>Aug 2020 · COVID-19 IT support</td>
-    <td align="center">🌟 <b>Best Initiator of the Year</b><br>Nov 2018 · Knowledge Lens</td>
+    <td align="center" width="50%">📋 <b>PMP® Certified</b><br>Project Management Institute · June 2026</td>
+    <td align="center" width="50%">☁️ <b>Google Cloud GenAI Engineer</b><br>Google Cloud</td>
   </tr>
 </table>
  
-  </div>
-</div>
+<table width="100%" cellspacing="0" cellpadding="10">
+  <tr>
+    <td align="center" width="33%">🥇 <b>Extra Mile Award</b><br>Knowledge Lens · Sept 2021</td>
+    <td align="center" width="34%">🏛️ <b>Govt. of Karnataka Appreciation</b><br>COVID-19 IT support · Aug 2020</td>
+    <td align="center" width="33%">🌟 <b>Best Initiator of the Year</b><br>Knowledge Lens · Nov 2018</td>
+  </tr>
+</table>
  
 ---
  
